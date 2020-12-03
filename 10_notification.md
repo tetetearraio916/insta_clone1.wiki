@@ -9,5 +9,5 @@
 
 
 ## 今後の対応策
-- jafascriptで実装し直す
+- javascriptで実装し直す
 - 環境構築の見直し
